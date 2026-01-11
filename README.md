@@ -12,7 +12,7 @@ The project file is [pandas_data_cleaning.ipynb](./pandas_data_cleaning.ipynb)
 
 This project performs data cleaning and exploratory analysis on cricket match statistics. The analysis includes:
 
-- Renaming columns for clarity (Mat → Matches, NO → Not_Outs, etc.)
+- Renaming columns for clarity
 - Handling missing values
 - Removing duplicate entries
 - Extracting player names and country codes from combined fields
